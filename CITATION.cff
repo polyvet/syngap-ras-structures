@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "SynGAP and Ras: co-predicted structures, pocket analysis, and a negative result"
+message: "If you use these coordinates or tables, please cite both this repository and version 2 of the associated preprint."
+type: dataset
+authors:
+  - family-names: "Kostoulas"
+    given-names: "Polychronis"
+    orcid: "https://orcid.org/0000-0001-7051-1541"
+    affiliation: "Laboratory of Epidemiology and Artificial Intelligence, School of Health Sciences, University of Thessaly, Greece"
+repository-code: "https://github.com/polyvet/syngap-ras-structures"
+url: "https://github.com/polyvet/syngap-ras-structures"
+year: 2026
+abstract: >-
+  Five AlphaFold 3 co-predicted models of the human SynGAP GAP domain
+  (residues 398-730) with H-Ras, GTP and Mg, the fifteen receptors cut from
+  them, the full fpocket and P2Rank pocket analysis, and the measurements
+  behind a negative result: no druggable pocket is found at the SynGAP-Ras
+  interface, and the highest-scoring cavity in the system is the Ras
+  nucleotide pocket, present only because the nucleotide was removed before
+  detection. Structural coordinates and anything derived from them are
+  AlphaFold Server Output and are subject to its terms, which restrict use to
+  non-commercial purposes and prohibit use in automated ligand-binding
+  prediction. Computational hypothesis-generation and method-check material
+  only; no experimental validation, no clinical guidance.
+keywords:
+  - SYNGAP1
+  - SynGAP
+  - Ras
+  - AlphaFold
+  - pocket detection
+  - fpocket
+  - P2Rank
+  - negative result
+  - reproducibility
+license-url: "https://github.com/polyvet/syngap-ras-structures/blob/main/LICENSE.md"
+references:
+  - type: article
+    title: "Interface-adjacent pocket hypotheses for SynGAP and Ras do not survive a corrected receptor"
+    authors:
+      - family-names: "Kostoulas"
+        given-names: "Polychronis"
+    doi: "10.21203/rs.3.rs-9842829"
+    year: 2026
