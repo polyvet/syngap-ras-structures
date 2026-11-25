@@ -138,9 +138,7 @@ Rebuilding the receptors from the models requires parsing the mmCIF, splitting b
 
 ## AI use
 
-Claude (Anthropic) was used to rebuild the receptors, run the pocket detection,
-compute the comparisons, draw the figures and draft the documentation. See
-`AI_USE.md`, which also records an error made and corrected during that work.
+See `AI_USE.md`.
 
 ## Citing
 
