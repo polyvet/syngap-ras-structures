@@ -136,6 +136,12 @@ Nothing here is a validated binder, stabiliser or activator. No binding assay, n
 
 Rebuilding the receptors from the models requires parsing the mmCIF, splitting by chain and renumbering SynGAP by +397. Rerunning pocket detection requires fpocket built from source; its bundled plugin binaries are x86-64 only.
 
+## AI use
+
+Claude (Anthropic) was used to rebuild the receptors, run the pocket detection,
+compute the comparisons, draw the figures and draft the documentation. See
+`AI_USE.md`, which also records an error made and corrected during that work.
+
 ## Citing
 
 See `CITATION.cff`. Cite the preprint for the analysis and this repository for the coordinates and tables.
